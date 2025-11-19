@@ -1,0 +1,267 @@
+#window-wrapper {
+    background: linear-gradient(to bottom, #5d888567, #5d8885);
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(34, 34, 34);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+#IT-CU {
+    color: white;
+    background-color: white;
+    border-radius: 45%;
+}
+#socialMedia {
+    margin: 20px;
+}
+figcaption {
+    margin: 20px;
+}
+#fig {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+#icons, #wk, #telegram {
+    width: 40px;
+    height: 40px;
+}
+#IT-CU {
+    width: 90px;
+    height: 90px;
+}
+#menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+#news1, #news2, #news3, #news4{
+    margin: 10px;
+    color: #000000;
+}
+#COLUMNS {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    width: 100%;
+    height: 700px;
+    grid-gap: 10px;
+    border-radius: 10px;
+}
+#column1, #column3{
+    display: grid;
+    background-color: rgb(34, 34, 34);
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+#column2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 20px;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+#column2 {
+    border: solid 2px white;
+    border-radius: 20px;
+}
+#rectanble1, #rectanble2, #rectanble3, #rectanble4, #rectanble5, #rectanble6 {
+    border-radius: 50%;
+    border: solid 2px white;
+}
+#rectanble1 img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#rectanble2 img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#rectanble3 img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#rectanble4 img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#rectanble5 img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#rectanble6 img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#img1, #img2, #img3, #img4, #img5, #img6 {
+    border-radius: 50%;
+}
+
+img {
+    border-radius: 50%;
+}
+#voi6, #voi5, #voi4, #voi3, #voi2, #voi1 {
+    color: white;
+}
+#cr6, #cr5, #cr4, #cr3, #cr2, #cr1 {
+    display: flex;
+    border-radius: 20px;
+    width: 100%;
+    align-items: center;
+}
+
+#Video {
+    display: grid;
+    width: 90%;
+    height: 600px;
+    border: solid 2px white;
+    margin: 80px;
+    border-radius: 20px;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+#Video iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+#PHOTOS {
+    display: flex;
+    width: 100%;
+    height: 200px;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 10px;
+}
+#F1 {
+    width: 180px;
+    height: 180px;
+}
+#F2 {
+    width: 180px;
+    height: 180px;
+}
+#F3 {
+    width: 180px;
+    height: 180px;
+} 
+#F4 {
+    width: 180px;
+    height: 180px;
+}
+#F5 {
+    width: 180px;
+    height: 180px;
+}
+#Cubes {
+    display: grid;
+    text-align: center;
+    font-size: 25px;
+}
+#cube1 {
+    font-size: 25px;
+}
+#AfterAfterGRID {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+#Gallery {
+    display: grid;
+    grid-template-rows: auto 1fr 1fr; /* Строки: заголовок, img1, img2 */
+    background-color: rgb(34, 34, 34);
+    justify-items: center;
+    align-items: start;
+    text-align: center;
+    margin: 20px;
+    border-radius: 10px;
+    border: 10px;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+#Gallery h2 {
+    color: white;
+    margin: 20px;
+}
+#left1, #left2 {
+    width: 90%;
+    height: auto;
+    margin: 20px; /* Центрируем внутри #Gallery */
+    border-radius: 20px;
+    object-fit: cover; /* Сохраняем пропорции */
+    border: solid 2px white;
+}
+#Questions {
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+    display: grid;
+    grid-template-rows: auto repeat(8, auto); /* 1 строка для h2, 8 строк для вопросов */
+    justify-items: center;
+    align-items: start;
+    text-align: center;
+    background-color: rgb(34, 34, 34);
+    border-radius: 10px;
+    margin: 20px;
+    color: white;
+    padding: 10px;
+    gap: 10px;
+}
+#Questions h2 {
+    color: white;
+}
+#Question1, #Question2, #Question3, #Question4,
+#Question5, #Question6, #Question7, #Question8 {
+    display: grid;
+    width: 100%; /* Занимает всю ширину родителя */
+    max-width: 90%; /* Ограничиваем ширину */
+    height: auto;
+    color: black;
+    background-color:white;
+    border-radius: 20px;
+    font-size: 25px;
+    background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00c8, #ff0000);
+}
+#Question1, #Question2, #Question3, #Question4,
+#Question5, #Question6, #Question7, #Question8 :hover {
+
+}
+#footer {
+    display: grid;
+    grid-template-columns: auto repeat(3, auto);
+    justify-items: center;
+    text-align: center;
+    align-items: start;
+    background-color: rgb(34, 34, 34);
+    color: white;
+    border-radius: 10px;
+    font-size: 15px;
+    margin: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+#logo1, #logo2 {
+    width: 60px;
+    height: 60px;
+}
